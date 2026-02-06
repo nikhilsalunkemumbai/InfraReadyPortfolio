@@ -1,0 +1,8 @@
+=== Security Group Analysis: Domain Admins ===
+
+Direct Members:
+  [user] Administrator
+  [group] Enterprise Admins
+
+Nested Security Groups:
+  Enterprise Admins
