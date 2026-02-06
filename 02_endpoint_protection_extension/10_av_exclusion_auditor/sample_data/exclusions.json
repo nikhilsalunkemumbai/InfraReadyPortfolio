@@ -1,0 +1,13 @@
+{
+  "exclusions": [
+    "C:\\\\Windows\\\\System32\\\\*.dll",
+    "C:\\\\Program Files\\\\App\\\\temp\\\\*",
+    "C:\\\\Users\\\\Public\\\\Documents\\\\Report.txt",
+    "C:\\\\",
+    "%SYSTEMDRIVE%\\\\Users\\\\Public\\\\Desktop\\\\*",
+    "/home/user/data/*.js",
+    "/opt/app/bin/service.exe",
+    "*.ps1",
+    "C:\\\\Program Files\\\\MySafeApp\\\\SafeProcess.exe"
+  ]
+}
