@@ -1,0 +1,4 @@
+Changed: GPO_GUID1\file2.xml
+Changed: GPO_GUID2\fileA.txt
+Missing in Path1: GPO_GUID1\file3.json
+Missing in Path1: GPO_GUID3\fileX.sys
