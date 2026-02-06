@@ -1,0 +1,14 @@
+[2026-02-03 18:59:50] [INFO] Endpoint Isolation Script started.
+[2026-02-03 18:59:50] [INFO] Initiating endpoint isolation.
+[2026-02-03 18:59:58] [INFO] Created firewall rule: EDR-Isolation-Block-Inbound
+[2026-02-03 19:00:03] [INFO] Created firewall rule: EDR-Isolation-Block-Outbound
+[2026-02-03 19:00:03] [INFO] Configuring management exceptions for [MANAGEMENT_IP]:[MANAGEMENT_PORT]
+[2026-02-03 19:00:07] [INFO] Created firewall rule: EDR-Isolation-Allow-Inbound-Management
+[2026-02-03 19:00:11] [INFO] Created firewall rule: EDR-Isolation-Allow-Outbound-Management
+[2026-02-03 19:00:11] [INFO] Endpoint isolation completed successfully.
+[2026-02-03 19:00:11] [INFO] Endpoint Isolation Script finished.
+[2026-02-03 19:16:50] [INFO] Endpoint Isolation Script started.
+[2026-02-03 19:16:50] [INFO] Restoring network connectivity.
+[2026-02-03 19:16:59] [INFO] Removed all isolation firewall rules.
+[2026-02-03 19:16:59] [INFO] Network connectivity restored.
+[2026-02-03 19:16:59] [INFO] Endpoint Isolation Script finished.
