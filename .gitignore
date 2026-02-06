@@ -1,0 +1,36 @@
+# Git Ignore for infra_ready_tools repository
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.Python
+.Python/
+
+# C# / .NET
+[Bb]in/
+[Oo]bj/
+*.csproj.user
+*.suo
+*.user
+*.userosf
+*.sln.docstates
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Visual Studio Code
+.vscode/
+
+# Environment
+.env
+.venv
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
