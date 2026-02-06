@@ -1,0 +1,60 @@
+# Tool Manifest for: Kerberoasting Detection Script
+
+# --- Metadata ---
+name: "Kerberoasting Detection Script"
+tool_id: "phase0-py-13"
+phase: 0
+category: "Active Directory & GPO Security"
+language: "Python"
+version: "0.1.0"
+status: "Validated (Standards)" # Lifecycle: Planned -> In-Progress -> Completed -> Documented -> Tested -> Pushed -> Validated (Standards)
+
+# --- Location & Structure ---
+directory: "phase0/03_active_directory_gpo_security/13_kerberoasting_detection_script"
+
+# --- Logic & Purpose ---
+purpose: "Identifies potential Kerberoasting vulnerabilities in Active Directory by analyzing service principal names (SPNs)."
+core_logic:
+  - "Enumerates service principal names (SPNs) from Active Directory, focusing on user accounts associated with SPNs."
+  - "Filters results and outputs findings to a CSV file."
+  - "Helps administrators identify accounts with weak or default passwords that could be exploited via Kerberoasting."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-04"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Implemented"
+    date: "2026-02-04"
+    version: "0.1.0"
+    notes: "Initial Python script (kerberoasting_detection.py) implemented."
+  - event: "Tested"
+    date: "2026-02-04"
+    version: "1.0.0"
+    notes: "Tool logic verified using mock harness/tests, demonstrating functionality without a live AD environment."
+  - event: "Standards Validation"
+    date: "2026-02-04"
+    version: "1.0.0"
+    notes: "Tool validated against project standards."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Uses Python's `argparse` for consistent CLI flags."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Implements `try-except` blocks and `sys.exit()` for error conditions."
+  logging_output_format:
+    applied: true
+    notes: "Uses `logging` module with [INFO], [ERROR] prefixes."
+  testing_methodology_structure:
+    applied: true
+    notes: "Unit tests are implemented in `tests/test_kerberoasting_detection.py` and validate script execution and output."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage are in `README.md` and as a module-level docstring in `src/kerberoasting_detection.py`."
+  how_it_relates_doc:
+    applied: true
+    notes: "`HOW_IT_RELATES.md` is present and correctly links the tool to resume experience."
