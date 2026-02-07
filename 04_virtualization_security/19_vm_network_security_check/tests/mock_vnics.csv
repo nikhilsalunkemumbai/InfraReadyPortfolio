@@ -1,0 +1,7 @@
+vm_name,vnic_name,port_group,promiscuous_mode
+VM-WEB01,eth0,DMZ-Prod,false
+VM-APP01,eth0,App-Tier,false
+VM-DB01,eth0,DB-Tier,true
+VM-MGMT01,eth0,DMZ-Prod,false
+VM-SVC01,eth0,App-Tier,true
+VM-SVC02,eth0,Legacy-Net,false

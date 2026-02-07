@@ -1,0 +1,6 @@
+vm_name,vnic_name,port_group,promiscuous_mode
+VM01,vNIC01,Prod-Network,false
+VM02,vNIC01,DMZ-Network,false
+VM03,vNIC01,Legacy-Network,true
+VM04,vNIC01,Prod-Network,true
+VM05,vNIC01,Untrusted-Network,false

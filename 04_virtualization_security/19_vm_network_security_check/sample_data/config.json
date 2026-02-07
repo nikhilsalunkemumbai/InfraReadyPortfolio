@@ -1,0 +1,12 @@
+{
+  "VMNames": ["VM-Web-01", "VM-App-02"],
+  "VirtualizationPlatform": {
+    "Type": "Hyper-V",
+    "Server": "hyperv-host-01.local",
+    "Credentials": {
+      "Username": "admin_user",
+      "Password": "secure_password"
+    }
+  },
+  "OutputPath": "C:	emp\vm_network_report.json"
+}
