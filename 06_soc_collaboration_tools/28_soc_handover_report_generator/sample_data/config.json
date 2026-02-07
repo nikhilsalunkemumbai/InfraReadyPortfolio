@@ -1,0 +1,17 @@
+{
+  "IncidentManagementSystem": {
+    "Type": "ServiceNow",
+    "Url": "https://simulated.servicenow.com",
+    "Credentials": {
+      "Username": "soc_reporter",
+      "Password": "secure_password"
+    },
+    "QueryFilters": {
+      "Status": "Active",
+      "Severity": ["High", "Critical"],
+      "AssignedGroup": "SOC Tier 1"
+    }
+  },
+  "OutputReportPath": "C:\SOCReports\SOC_Handover_Report_20260205.pdf",
+  "ReportFormat": "PDF"
+}

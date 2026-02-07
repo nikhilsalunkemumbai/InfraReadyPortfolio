@@ -1,0 +1,3 @@
+- Blocked phishing domains.
+- Notified affected users.
+- Implemented temporary VPN lockout.

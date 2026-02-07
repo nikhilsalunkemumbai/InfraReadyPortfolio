@@ -1,0 +1,2 @@
+- Phishing campaign detected.
+- Brute-force attempt on VPN.

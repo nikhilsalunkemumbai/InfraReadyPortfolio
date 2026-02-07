@@ -1,0 +1,53 @@
+# Tool Manifest for: SOC Handover Report Generator
+
+# --- Metadata ---
+name: "SOC Handover Report Generator"
+tool_id: "phase0-ps-28"
+phase: 0
+category: "SOC Collaboration Tools"
+language: "PowerShell"
+version: "0.1.1"
+status: "completed"
+
+# --- Location & Structure ---
+directory: "06_soc_collaboration_tools/28_soc_handover_report_generator"
+
+# --- Logic & Purpose ---
+purpose: "Generates SOC handover reports from ticket systems or incident data."
+core_logic:
+  - "Connects to incident management systems or parses log data."
+  - "Extracts key information from active incidents."
+  - "Formats data into a structured report for shift handovers."
+  - "Ensures critical details are passed to the next shift."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Planned"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Tool design and purpose defined based on TRACKER and relevant resume bullet."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Uses PowerShell's `param()` block for consistent CLI flags."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Implements try/catch blocks and uses appropriate exit codes."
+  logging_output_format:
+    applied: true
+    notes: "Uses Write-Host for console output and logs actions to an optional file."
+  testing_methodology_structure:
+    applied: false
+    notes: "Testing will involve manual execution or mocked data due to dependency on external systems."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage will be in README.md and as comments in the PowerShell script."
+  how_it_relates_doc:
+    applied: true
+    notes: "HOW_IT_RELATES.md will explain the tool's connection to resume experience."
