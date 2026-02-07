@@ -1,0 +1,53 @@
+# Tool Manifest for: Security Metric Dashboard Exporter
+
+# --- Metadata ---
+name: "Security Metric Dashboard Exporter"
+tool_id: "phase0-go-30"
+phase: 0
+category: "SOC Collaboration Tools"
+language: "Go"
+version: "0.1.1"
+status: "Completed"
+
+# --- Location & Structure ---
+directory: "phase0/06_soc_collaboration_tools/30_security_metric_dashboard_exporter"
+
+# --- Logic & Purpose ---
+purpose: "A Go-based command-line tool to collect, parse, and export security-related metrics into a standardized CSV format."
+core_logic:
+  - "Connects to various security data sources (e.g., SIEM, vulnerability scanners - simulated)."
+  - "Collects and parses security metrics (e.g., number of open vulnerabilities, incident count)."
+  - "Exports aggregated metrics into a standardized CSV format for dashboard integration."
+  - "Supports filtering and aggregation of metrics based on user-defined criteria."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Planned"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Tool design and purpose defined based on TRACKER and relevant resume bullet."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Uses Go's `flag` package for consistent CLI flags."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Uses Go's `log` and `os.Exit` for error conditions."
+  logging_output_format:
+    applied: true
+    notes: "Uses [INFO], [WARNING], [ERROR] prefixes for verbose output to stderr."
+  testing_methodology_structure:
+    applied: false
+    notes: "Testing will involve manual verification or mocked data due to external data source dependencies."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage will be in README.md and as comments in the Go file."
+  how_it_relates_doc:
+    applied: true
+    notes: "HOW_IT_RELATES.md will explain the tool's connection to resume experience."
