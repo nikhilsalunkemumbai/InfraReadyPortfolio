@@ -1,0 +1,5 @@
+VM1,user1@vsphere.local,Admin
+VM2,user2@vsphere.local,ReadOnly
+Host1,user3@vsphere.local,NoAccess
+Cluster1,user4@vsphere.local,Administrator
+VM3,user5@vsphere.local,Network Admin

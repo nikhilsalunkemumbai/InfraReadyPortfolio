@@ -1,0 +1,7 @@
+{
+  "vcenter_server": "vcenter.simulated.local",
+  "username": "auditor_user",
+  "password": "auditor_password",
+  "insecure_skip_verify": true,
+  "output_report_path": "vcenter_permission_report.csv"
+}

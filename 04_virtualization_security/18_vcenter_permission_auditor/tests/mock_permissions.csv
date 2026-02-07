@@ -1,0 +1,6 @@
+Entity,User,Role
+VM01,user1,ReadOnly
+Cluster01,admin1,Admin
+VM02,user2,NoAccess
+Folder01,admin2,PowerUser
+Datacenter01,superadmin,Administrator
