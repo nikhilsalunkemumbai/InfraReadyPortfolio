@@ -1,0 +1,21 @@
+{
+  "runbook_file": "dr_runbook.md",
+  "simulation_config": {
+    "mock_commands": {
+      "restore-db": {
+        "success_output": "Database restored successfully to DR_DB_SERVER.",
+        "failure_output": "Error: Database restoration failed. Check logs."
+      },
+      "check-app-status": {
+        "success_output": "Application is ONLINE.",
+        "failure_output": "Application is OFFLINE."
+      }
+    },
+    "expected_dependencies": [
+      "backup_storage_path",
+      "DR_DB_SERVER",
+      "BACKUP_FILE"
+    ]
+  },
+  "output_report_file": "dr_runbook_validation_report.json"
+}

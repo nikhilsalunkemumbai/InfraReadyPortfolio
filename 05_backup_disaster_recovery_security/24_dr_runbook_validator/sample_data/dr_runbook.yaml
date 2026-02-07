@@ -1,0 +1,28 @@
+Metadata:
+  Version: 1.0
+  Date: 2026-02-06
+
+ActivationCriteria:
+  Severity: High
+  Trigger: "Major system outage"
+
+ResponseTeam:
+  Lead: "John Doe"
+  Contact: "john.doe@example.com"
+
+CommunicationPlan:
+  Internal: "Email, Slack"
+  External: "Press release template"
+
+RecoverySteps:
+  - Step: "Assess impact"
+    Owner: "Ops Team"
+  - Step: "Execute failover"
+    Owner: "DR Team"
+
+Validation:
+  Method: "Post-recovery checks"
+
+# Optional sections
+PostMortem:
+  Enabled: true

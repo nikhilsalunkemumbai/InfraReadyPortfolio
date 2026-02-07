@@ -1,0 +1,25 @@
+# DR Runbook Example
+Metadata:
+  Version: 1.0
+  Date: 2026-02-05
+
+Objective:
+  - Restore critical services
+  - Minimize downtime
+
+Prerequisites:
+  - Access to backup systems
+  - Network diagrams
+  - Credentials:
+      DB: user, pass
+      App: user, pass
+
+Steps:
+  - Step1: Verify outage
+  - Step2: Failover primary DB
+    - Substep2a: Check logs
+  - Step3: Restore application servers
+
+Testing:
+  - LastTested: 2026-01-01
+  - TestFrequency: Quarterly
