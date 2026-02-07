@@ -1,0 +1,7 @@
+{
+  "UserVars.SSH.Enabled": "0",
+  "Security.PasswordPolicy": "true",
+  "Misc.LoginBanner": "Warning: Unauthorized Access Prohibited",
+  "VMkernel.Boot.autoCreateVMFS": "false",
+  "System.NTP.Enabled": "true"
+}

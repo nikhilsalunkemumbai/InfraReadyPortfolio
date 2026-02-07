@@ -1,0 +1,5 @@
+# ESXi Host Configuration
+SSH_Enabled=false
+NTP_Configured=true
+Password_Policy_Complex=true
+Unknown_Setting=some_value

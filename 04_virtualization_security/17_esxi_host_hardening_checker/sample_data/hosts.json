@@ -1,0 +1,12 @@
+[
+  {
+    "host": "esxi-host-01.local",
+    "username": "root",
+    "password": "password1!"
+  },
+  {
+    "host": "esxi-host-02.local",
+    "username": "admin",
+    "password": "secure_password"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "SSH_Enabled": "false",
+  "NTP_Configured": "true",
+  "Password_Policy_Complex": "true",
+  "VMotion_Enabled": "false"
+}
