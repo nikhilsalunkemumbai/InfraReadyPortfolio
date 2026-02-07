@@ -1,0 +1,6 @@
+vm_name,snapshot_name,creation_date,description
+VM01,SnapshotA,2025-01-01,Initial backup
+VM01,SnapshotB,2025-01-15,Before patch
+VM02,SnapshotC,2024-06-01,Old snapshot
+VM03,SnapshotD,2025-11-20,
+VM04,SnapshotE,InvalidDate,Valid description

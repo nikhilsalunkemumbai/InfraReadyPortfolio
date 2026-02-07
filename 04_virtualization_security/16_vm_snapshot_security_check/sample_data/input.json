@@ -1,0 +1,10 @@
+{
+  "MinimumSnapshotAgeDays": 30,
+  "VirtualizationEnv": {
+    "Type": "VMware",
+    "Server": "simulated.vcenter.local",
+    "Username": "simulated_user",
+    "Password": "simulated_password"
+  },
+  "ReportOutputPath": "C:	emp\snapshot_report.csv"
+}

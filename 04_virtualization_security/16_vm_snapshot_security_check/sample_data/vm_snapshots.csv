@@ -1,0 +1,6 @@
+vm_name,snapshot_name,creation_date,description
+VM01,Snapshot-Fresh,2026-02-01,Regular backup snapshot
+VM02,Snapshot-Old,2025-01-15,Snapshot for OS upgrade (too old)
+VM03,Snapshot-NoDesc,2026-01-20,
+VM04,Snapshot-OldNoDesc,2025-01-01,
+VM05,Snapshot-InvalidDate,Invalid-Date,Regular backup

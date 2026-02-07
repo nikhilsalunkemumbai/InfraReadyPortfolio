@@ -1,0 +1,53 @@
+# Tool Manifest for: VM Snapshot Security Check
+
+# --- Metadata ---
+name: "VM Snapshot Security Check"
+tool_id: "phase0-ps-16"
+phase: 0
+category: "Virtualization Security"
+language: "PowerShell"
+version: "0.1.1"
+status: "completed"
+
+# --- Location & Structure ---
+directory: "04_virtualization_security/16_vm_snapshot_security_check"
+
+# --- Logic & Purpose ---
+purpose: "Identifies old VM snapshots and assesses their security risks."
+core_logic:
+  - "Connects to virtualization environment (simulated)."
+  - "Enumerates VM snapshots and filters by age."
+  - "Flags old snapshots as potential security risks."
+  - "Reports on snapshots requiring review or cleanup."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Planned"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Tool design and purpose defined based on TRACKER.md and relevant resume bullet."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Will use PowerShell's param() block for CLI arguments."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Will implement try/catch blocks and use appropriate exit codes."
+  logging_output_format:
+    applied: true
+    notes: "Will use Write-Host and Write-Verbose for console output, consistent with guide."
+  testing_methodology_structure:
+    applied: false
+    notes: "Testing will involve manual verification in a controlled lab environment or against mocked data due to complex virtualization dependencies."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage will be in README.md and PowerShell comment-based help."
+  how_it_relates_doc:
+    applied: true
+    notes: "HOW_IT_RELATES.md will explain the tool's connection to resume experience."
