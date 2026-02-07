@@ -1,0 +1,6 @@
+vm_name,disk_name,encryption_status
+VM-App01,disk01,Encrypted
+VM-DB01,disk02,Not Encrypted
+VM-Web01,disk03,Encrypted
+VM-FileSrv01,disk04,Unknown
+VM-Legacy,disk05,ENCRYPTED

@@ -1,0 +1,14 @@
+{
+  "target_vms": ["VM-DB-01", "VM-FileSrv-03"],
+  "virtualization_platform_connection": {
+    "type": "vSphere",
+    "server": "vcenter.simulated.local",
+    "username": "api_user",
+    "password": "api_password"
+  },
+  "disk_paths_to_check": [
+    "/vmfs/volumes/datastore1/VM-DB-01/VM-DB-01.vmdk",
+    "/vmfs/volumes/datastore2/VM-FileSrv-03/VM-FileSrv-03_1.vmdk"
+  ],
+  "output_report_file": "virtual_disk_encryption_report.csv"
+}
