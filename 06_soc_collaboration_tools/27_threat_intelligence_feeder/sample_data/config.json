@@ -1,0 +1,26 @@
+{
+  "threat_intelligence_feeds": [
+    {
+      "name": "MalwareBazaar",
+      "type": "API",
+      "endpoint": "https://bazaar.abuse.ch/api/download/file/",
+      "api_key": "simulated_malwarebazaar_key",
+      "indicators_to_fetch": ["hash", "file_name"]
+    },
+    {
+      "name": "OTX_AlienVault",
+      "type": "API",
+      "endpoint": "https://otx.alienvault.com/api/v1/indicators/IPv4/",
+      "api_key": "simulated_otx_key",
+      "indicators_to_fetch": ["ip", "reputation"]
+    },
+    {
+      "name": "PhishingBlocklist",
+      "type": "URL_List",
+      "url": "https://raw.githubusercontent.com/phishing_blocklist/blocklist.txt",
+      "indicators_to_fetch": ["domain"]
+    }
+  ],
+  "output_format": "json",
+  "output_file_path": "threat_intel_indicators.json"
+}
