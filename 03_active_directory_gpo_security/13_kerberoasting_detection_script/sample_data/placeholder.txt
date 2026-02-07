@@ -1,3 +1,0 @@
-# This directory contains sample data for the Kerberoasting Detection Script.
-# The script currently uses internal simulated AD data.
-# In a real scenario, this might contain input files for alternative AD enumeration methods.

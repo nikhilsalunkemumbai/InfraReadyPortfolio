@@ -1,2 +1,0 @@
-open_incidents: 20
-avg_resolution_time: 1.5

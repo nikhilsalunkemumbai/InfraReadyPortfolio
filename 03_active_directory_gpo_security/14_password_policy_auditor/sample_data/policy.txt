@@ -1,8 +1,0 @@
-# Sample Password Policy Settings
-MinPasswordLength: 8
-PasswordComplexity: Enabled
-PasswordHistory: 10
-MaxPasswordAgeDays: 60
-AccountLockoutThreshold: 3
-AccountLockoutDurationMinutes: 30
-ResetLockoutCounterMinutes: 30

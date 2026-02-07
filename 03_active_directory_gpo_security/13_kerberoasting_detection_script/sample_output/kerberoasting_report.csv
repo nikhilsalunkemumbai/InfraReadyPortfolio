@@ -1,4 +1,0 @@
-sAMAccountName,UserPrincipalName,ServicePrincipalNames
-sqlservice,sqlservice@corp.local,MSSQLSvc/sql01.corp.local:1433;MSSQLSvc/sql01.corp.local
-webappsvc,webappsvc@corp.local,HTTP/web01.corp.local
-backupsvc,backupsvc@corp.local,BackupSvc/backup01.corp.local

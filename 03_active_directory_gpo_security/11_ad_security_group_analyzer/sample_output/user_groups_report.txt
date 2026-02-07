@@ -1,5 +1,0 @@
-=== Security Groups for User: generic_user_upn ===
-
-  Domain Admins
-  Enterprise Admins
-  Schema Admins

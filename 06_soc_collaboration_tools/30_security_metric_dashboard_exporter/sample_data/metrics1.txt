@@ -1,2 +1,0 @@
-total_alerts: 1000
-critical_alerts: 50
