@@ -1,0 +1,28 @@
+Endpoint Security Health Check Report
+===================================
+
+Health Check Summary:
+  Passed:   4
+  Failed:   0
+  Warnings: 0
+  Errors:   0
+  Total:    4
+
+Detailed Results:
+
+- Antivirus Status
+  Status : Pass
+  Details: Antivirus is enabled and up-to-date.
+
+- Windows Firewall Status
+  Status : Pass
+  Details: All firewall profiles are enabled.
+
+- User Account Control (UAC)
+  Status : Pass
+  Details: UAC is enabled.
+
+- Last System Update
+  Status : Pass
+  Details: System updated recently on 30-01-2026.
+
