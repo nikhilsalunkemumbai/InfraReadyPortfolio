@@ -1,0 +1,30 @@
+{
+  "backup_systems_to_check": [
+    {
+      "name": "CloudBackup-S3",
+      "type": "S3_Compatible",
+      "endpoint": "s3.simulated.cloud",
+      "bucket": "critical-backups",
+      "credentials": {
+        "access_key": "simulated_access_key",
+        "secret_key": "simulated_secret_key"
+      },
+      "checks": {
+        "immutability": true,
+        "versioning_enabled": true,
+        "object_lock_enabled": true
+      }
+    },
+    {
+      "name": "TapeLibrary-LTO7",
+      "type": "Tape_Library",
+      "location": "OffsiteVault-1",
+      "checks": {
+        "air_gapped": true,
+        "physical_access_controls": true,
+        "worm_compliant": false
+      }
+    }
+  ],
+  "output_report_path": "ransomware_protection_report.json"
+}

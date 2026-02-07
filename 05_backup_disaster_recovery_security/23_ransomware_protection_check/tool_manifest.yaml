@@ -1,0 +1,52 @@
+# Tool Manifest for: Ransomware Protection Check
+
+# --- Metadata ---
+name: "Ransomware Protection Check"
+tool_id: "phase0-go-23"
+phase: 0
+category: "Backup & Disaster Recovery Security"
+language: "Go"
+version: "0.1.1"
+status: "Completed"
+
+# --- Location & Structure ---
+directory: "05_backup_disaster_recovery_security/23_ransomware_protection_check"
+
+# --- Logic & Purpose ---
+purpose: "Verifies backup protection mechanisms against ransomware (e.g., immutability, air-gapping)."
+core_logic:
+  - "Checks backup systems for ransomware protection features."
+  - "Validates immutability, air-gap configurations, or WORM (Write Once, Read Many) compliance."
+  - "Reports on the presence and configuration of these protection measures."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Planned"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Tool design and purpose defined based on TRACKER and relevant resume bullet."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Uses Go's `flag` package for consistent CLI flags."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Uses Go's `log` and `os.Exit` for error conditions."
+  logging_output_format:
+    applied: true
+    notes: "Uses [INFO], [WARNING], [ERROR] prefixes for verbose output to stderr."
+  testing_methodology_structure:
+    applied: false
+    notes: "Testing will involve manual verification or mocked API calls due to complex system interactions."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage will be in README.md and as comments in the Go file."
+  how_it_relates_doc:
+    applied: true
+    notes: "`HOW_IT_RELATES.md` will explain the tool's connection to resume experience."
