@@ -1,0 +1,9 @@
+{
+  "log_files": [
+    "incident_logs.csv"
+  ],
+  "log_file_type": "csv",
+  "timestamp_field": "timestamp",
+  "timestamp_format": "%Y-%m-%d %H:%M:%S",
+  "output_timeline_file": "incident_timeline.md"
+}

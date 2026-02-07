@@ -1,0 +1,8 @@
+timestamp,event_type,source,destination,action,result,user
+2026-01-15 10:00:01,Auth,WebSrv01,DC01,Login,Success,jdoe
+2026-01-15 10:00:05,Auth,WebSrv01,DC01,Login,Failure,jdoe
+2026-01-15 10:00:10,Auth,WebSrv01,DC01,Login,Failure,jdoe
+2026-01-15 10:00:12,Process,WebSrv01,,Execute,"powershell.exe -enc ...",system
+2026-01-15 10:00:15,Network,WebSrv01,MaliciousIP,Connection,Success,,
+2026-01-15 10:00:20,File,WebSrv01,,Access,"C:\Confidential\data.zip",Success,system
+2026-01-15 10:00:25,Auth,WebSrv01,DC01,Login,Success,admin
