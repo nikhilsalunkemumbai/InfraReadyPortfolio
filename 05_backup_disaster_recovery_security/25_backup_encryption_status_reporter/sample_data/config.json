@@ -1,0 +1,26 @@
+{
+  "BackupStoragePaths": [
+    "D:\BackupShare",
+    "\NetworkStorage\Backups"
+  ],
+  "BackupSystemConnections": [
+    {
+      "Type": "Veeam",
+      "Server": "veeam-bkr-01.local",
+      "Credentials": {
+        "Username": "veeam_reporter",
+        "Password": "secure_password"
+      }
+    },
+    {
+      "Type": "Commvault",
+      "Server": "commvault-cs-01.local",
+      "Credentials": {
+        "Username": "commvault_auditor",
+        "Password": "another_secure_password"
+      }
+    }
+  ],
+  "ExpectedEncryptionAlgorithm": "AES256",
+  "OutputReportPath": "C:\Reports\BackupEncryptionStatus.csv"
+}

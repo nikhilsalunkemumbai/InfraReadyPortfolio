@@ -1,0 +1,7 @@
+backup_set,file_path,encryption_tool,encryption_status
+DailyFull,archive_20260101.zip,Veeam,Applied
+DailyFull,db_backup_20260101.bak,Commvault,Not Applied
+WeeklyIncremental,app_data_20260105.tar,Veeam,Applied
+DailyFull,logs_20260101.log,None,Not Applied
+MonthlyArchive,old_data_20251201.zip,Veeam,Failed
+DailyFull,config_20260101.xml,Commvault,Applied

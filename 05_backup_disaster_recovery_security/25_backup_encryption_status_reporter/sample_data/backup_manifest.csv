@@ -1,0 +1,7 @@
+backup_set,file_path,encryption_tool,encryption_status
+FullBackup20260205,C:\Backups\data_full.zip,Veeam,Applied
+DiffBackup20260205,C:\Backups\data_diff.zip,Commvault,Not Applied
+IncBackup20260205,C:\Backups\data_inc.zip,Veeam,Applied
+FullBackup20260204,C:\Backups\old_full.zip,Commvault,Failed
+DiffBackup20260204,C:\Backups\old_diff.zip,Veeam,Applied
+TestBackup20260206,C:\Backups	est.zip,,UNKNOWN
