@@ -1,0 +1,11 @@
+{
+  "BackupPath": "C:\Backups\FinancialData",
+  "SecurityStandards": {
+    "AllowedGroups": ["BackupAdmins", "DomainAdmins"],
+    "DisallowedUsers": ["Everyone", "Guest"],
+    "MinimumPermissions": "ReadAndExecute",
+    "MaxPermissionLevel": "FullControl",
+    "CheckRecursive": true
+  },
+  "OutputReportPath": "C:\Logs\BackupPermissionReport.csv"
+}
