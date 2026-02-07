@@ -1,0 +1,53 @@
+# Tool Manifest for: Backup Integrity Verifier
+
+# --- Metadata ---
+name: "Backup Integrity Verifier"
+tool_id: "phase0-py-21"
+phase: 0
+category: "Backup & Disaster Recovery Security"
+language: "Python"
+version: "0.1.1"
+status: "completed"
+
+# --- Location & Structure ---
+directory: "05_backup_disaster_recovery_security/21_backup_integrity_verifier"
+
+# --- Logic & Purpose ---
+purpose: "Tests backup integrity by verifying restoration in an isolated environment."
+core_logic:
+  - "Takes a backup file path and a target isolation environment configuration."
+  - "Simulates restoration of the backup in the isolated environment."
+  - "Performs basic checks on restored data to confirm integrity."
+  - "Reports on the success or failure of the restoration and verification process."
+
+# --- Lifecycle & Version Control ---
+lifecycle:
+  - event: "Created"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Initial directory structure and manifest file created."
+  - event: "Planned"
+    date: "2026-02-05"
+    version: "0.1.0"
+    notes: "Tool design and purpose defined based on TRACKER and relevant resume bullet."
+
+# --- Shared Abstractions Application ---
+shared_abstractions:
+  cli_argument_parsing:
+    applied: true
+    notes: "Uses Python's `argparse` for consistent CLI flags."
+  error_handling_exit_codes:
+    applied: true
+    notes: "Implements error handling for file operations and simulation; uses sys.exit(0/1)."
+  logging_output_format:
+    applied: true
+    notes: "Uses standard logging with [INFO], [ERROR] prefixes."
+  testing_methodology_structure:
+    applied: false
+    notes: "Testing will involve manual execution and verification due to reliance on an isolated environment (simulated)."
+  declarative_tool_metadata:
+    applied: true
+    notes: "Tool description and usage will be in README.md and as module-level docstring in src/backup_verifier.py."
+  how_it_relates_doc:
+    applied: true
+    notes: "HOW_IT_RELATES.md will explain the tool's connection to resume experience."

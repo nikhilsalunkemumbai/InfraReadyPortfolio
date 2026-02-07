@@ -1,0 +1,13 @@
+{
+  "backup_file_path": "C:\backups\database_full_20260205.bak",
+  "isolated_environment_config": {
+    "type": "Docker",
+    "image": "ubuntu:latest",
+    "mount_path": "/mnt/restored_backup",
+    "commands_after_restore": [
+      "ls -la /mnt/restored_backup",
+      "grep 'important_data' /mnt/restored_backup/data.txt"
+    ]
+  },
+  "output_report_file": "backup_integrity_report.json"
+}
